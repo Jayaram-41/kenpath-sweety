@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
-    "test": "node --test",
+    "test": "node --test --test-concurrency=1 test/auth.test.js test/readings.test.js test/reports.test.js",
     "db:setup": "node scripts/setup-db.js",
     "db:seed": "node scripts/seed.js"
   },
@@ -17,5 +17,8 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
   }
 }

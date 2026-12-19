@@ -17,7 +17,8 @@ export const MESSAGES = {
   badSlot: 'Please choose a time slot.',
   perDay: 'You can add only 4 readings per day.',
   duplicate(slotLabel) {
-    return 'You already have a ' + slotLabel + ' reading for this date.';
+    const article = /^[aeiou]/i.test(slotLabel) ? 'an' : 'a';
+    return 'You already have ' + article + ' ' + slotLabel + ' reading for this date.';
   },
 };
 
