@@ -1,0 +1,13 @@
+:root {
+  --ink: #1C1B1A;
+  --accent: #C2410C;
+  --surface: #FBFAF7;
+  --card: #FFFFFF;
+  --border: #E7E3DA;
+  --muted: #6B6560;
+  --error: #B91C1C;
+  --success: #15803D;
+  --radius-card: 10px;
+  --radius-control: 6px;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
