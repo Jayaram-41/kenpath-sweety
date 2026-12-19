@@ -2,6 +2,7 @@ import cookieParser from 'cookie-parser';
 import express from 'express';
 import { errorHandler, sendError } from './middleware/errorHandler.js';
 import { authRouter } from './routes/auth.js';
+import { readingsRouter } from './routes/readings.js';
 
 export const app = express();
 
@@ -13,6 +14,7 @@ app.get('/api/health', (_req, res) => {
 });
 
 app.use('/api/auth', authRouter);
+app.use('/api/readings', readingsRouter);
 
 app.use('/api', (_req, res) => {
   sendError(res, 404, 'form', 'Not found.');
