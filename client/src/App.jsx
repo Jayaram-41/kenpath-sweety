@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { AppShell } from './components/AppShell.jsx'
 import { AuthProvider, useAuth } from './context/AuthContext.jsx'
 import { AuthPage } from './pages/AuthPage.jsx'
 import { ReportsPage } from './pages/ReportsPage.jsx'
@@ -28,7 +29,9 @@ export default function App() {
             path="/"
             element={
               <RequireAuth>
-                <TodayPage />
+                <AppShell>
+                  <TodayPage />
+                </AppShell>
               </RequireAuth>
             }
           />
@@ -36,7 +39,9 @@ export default function App() {
             path="/reports"
             element={
               <RequireAuth>
-                <ReportsPage />
+                <AppShell>
+                  <ReportsPage />
+                </AppShell>
               </RequireAuth>
             }
           />
