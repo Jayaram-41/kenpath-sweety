@@ -34,8 +34,8 @@ Sweety is a small web app for a person with diabetes to log up to four blood glu
 1. Clone the repository and enter it:
 
    ```bash
-   git clone https://github.com/<you>/sweety.git
-   cd sweety
+   git clone https://github.com/Jayaram-41/kenpath-sweety
+   cd kenpath-sweety
    ```
 
 2. Install dependencies:
